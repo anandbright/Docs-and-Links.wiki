@@ -27,6 +27,14 @@ understand as well as have hands on for them as there would be lab exercises in 
 The two exams are quite lengthy each having a duration of around 3 hours. The questions may be just 45-50 in count but the length and content is heavy and will require you to think.
 The options are meant to be confusing and there could be more than one solution.
 
+## Suggested prep timeline:
+
+Set aside 8 weeks or two months. First 4 weeks go through all the courseworks, labs and documents and try to learn the concepts.
+Next 2 weeks focus on tests and questions and jot down all the points and topics you couldn't answer. Those need to go through again.
+Next each week schedule and give exams and in between the 5-6 days give a practice test daily and analyze the answers why one is incorrect which you thought to be right.
+
+GoodLuck!!
+
 Resources:
 
 Create a personal Azure subscription if you already don't have one as you will need on even if you have a corparate Azure account as the coursework requires hands on with a lot
