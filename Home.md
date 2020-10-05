@@ -70,7 +70,7 @@ Service Bus Queues: https://docs.microsoft.com/en-us/azure/service-bus-messaging
 Storage accounts: https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview
 
 
-### MISC-
+### MISC:
 
 Networking CIDR basics: https://www.dnsstuff.com/subnet-ip-subnetting-guide
 
@@ -93,7 +93,7 @@ Testprep https://www.testpreptraining.com/
 Scheduling- Schedule the exams in MS Certification page and choose a day for yourself where you could give a full day.
 During the exam-
 
-## After the certification read these worthy articles and be updated as an architect-
+## After the certification read these worthy articles and be updated as an architect:
 
 Sample codes for Azure: https://docs.microsoft.com/en-us/samples/browse/?products=azure
 
