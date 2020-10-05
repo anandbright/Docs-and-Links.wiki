@@ -1,7 +1,7 @@
-Welcome to the Docs-and-Links wiki for Azure Solutions Architect Prep guide!
+# Welcome to the Docs-and-Links wiki for Azure Solutions Architect Prep guide!
 
-Microsoft AZURE has emerged as a very strong cloud competitor in this fast emerging field and is here to stay. With all the professional software offerings and 
-industry leading integrations of dominant softwares and providers, Azure is going to be very big. I started with my Azure introduction around a year back in Oct 2019.
+## Microsoft AZURE has emerged as a very strong cloud competitor in this fast emerging field and is here to stay. With all the professional software offerings and 
+## industry leading integrations of dominant softwares and providers, Azure is going to be very big. I started with my Azure introduction around a year back in Oct 2019.
 
 Microsoft has aligned their certifications around roles which is more logical way in today's environment. You can target your role and study that path to become one in terms
 of raw knowledge. If you have a working project it's best but if not no need to get disappointed this is still a new field and everyone is learning, just do the labs and exercises.
@@ -46,25 +46,39 @@ From the certification dashboard choose online free way to prepare and follow th
 Apart from that you will need to refer a lot of docs from MS Azure Documentation too:
 
 App Gateway: https://docs.microsoft.com/en-us/azure/application-gateway/how-application-gateway-works
+
 AAD Health agent: https://docs.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-health-agent-install
+
 App service app restrictions: https://docs.microsoft.com/en-us/azure/app-service/app-service-ip-restrictions
+
 Azure N/W limits: https://github.com/MicrosoftDocs/azure-docs/blob/master/includes/azure-virtual-network-limits.md
+
 Azure subscription limits: https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits
+
 Azure Virtual Networks FAQ: https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-faq
+
 SSL Certificate: https://docs.microsoft.com/en-us/azure/app-service/configure-ssl-certificate
+
 Service Bus Queues: https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues
                     https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview
+
 Storage accounts: https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview
 
 
 MISC-
 
 Networking CIDR basics: https://www.dnsstuff.com/subnet-ip-subnetting-guide
+
 Azure RBAC Lab: https://azurecitadel.com/infra/vdc/lab5/
+
 Choosing right Azure Load Balancer DevBlog: https://devblogs.microsoft.com/premier-developer/azure-load-balancing-solutions-a-guide-to-help-you-choose-the-correct-option/
+
 https://www.concurrency.com/blog/w/azure-traffic-manager-vs-azure-load-balancer
+
 Kubernetes components: https://kubernetes.io/docs/concepts/overview/components/
+
 https://quizlet.com/ for fun Azure conecpts flashcards
+
 
 Sample tests and questions:
 UDEMY:
