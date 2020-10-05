@@ -1,4 +1,4 @@
-Welcome to the Docs-and-Links wiki!
+Welcome to the Docs-and-Links wiki for Azure Solutions Architect Prep guide!
 
 Microsoft AZURE has emerged as a very strong cloud competitor in this fast emerging field and is here to stay. With all the professional software offerings and 
 industry leading integrations of dominant softwares and providers, Azure is going to be very big. I started with my Azure introduction around a year back in Oct 2019.
