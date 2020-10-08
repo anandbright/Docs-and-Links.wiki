@@ -92,7 +92,7 @@ https://quizlet.com/ for fun Azure concepts flashcards
 ### Sample tests and questions:
 UDEMY:
 
-AZ-300 Microsoft Azure Architect Practice Exam Questions (2 tests)
+AZ-300/303 Microsoft Azure Architect Practice Exam Questions (2 tests)
 
 AZ-301/304 Azure Architect Design Practice Test (2 tests)
 
