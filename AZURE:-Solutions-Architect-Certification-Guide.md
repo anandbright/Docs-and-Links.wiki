@@ -47,7 +47,9 @@ Microsoft's own learning portal is best. It gives you Azure sandbox environment 
 ### I have forked an amazing detailed guide from a kind person here 
 ### For AZ 300/303 here - https://github.com/anandbright/az-300-prep-kit
 ### For AZ 301/304 - https://github.com/anandbright/az-301-prep-kit
- 
+
+### Azure ARM Teamplates: https://github.com/anandbright/AzureStack-QuickStart-Templates
+
 From the certification dashboard choose online free way to prepare and follow the path they suggest in the certification dashboard.
 
 ### Apart from that you will need to refer a lot of docs from MS Azure Documentation too:
