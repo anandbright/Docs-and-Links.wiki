@@ -1,6 +1,8 @@
-# Welcome to the Docs-and-Links wiki for Azure Solutions Architect Prep guide!
+# Welcome to the Docs-and-Links wiki for Azure
 
-## Microsoft AZURE has emerged as a very strong cloud competitor in this fast emerging field and is here to stay. With all the professional software offerings and industry leading integrations of dominant softwares and providers, Azure is going to be very big. I started with my Azure introduction around a year back in Oct 2019.
+## This is Azure Solutions Architect Prep guide!
+
+### Microsoft AZURE has emerged as a very strong cloud competitor in this fast emerging field and is here to stay. With all the professional software offerings and industry leading integrations of dominant softwares and providers, Azure is going to be very big. I started with my Azure introduction around a year back in Oct 2019.
 
 ### Microsoft has aligned their certifications around roles which is more logical way in today's environment. You can target your role and study that path to become one in terms of raw knowledge. If you have a working project it's best but if not no need to get disappointed this is still a new field and everyone is learning, just do the labs and exercises.
 
@@ -45,6 +47,9 @@ Scott Duffy's AZ - 300/303 course and AZ - 301/304 course complete with all modu
 Microsoft's own learning portal is best. It gives you Azure sandbox environment almost for whole day and your daily quota get's refreshed each day :)
 
 ### https://docs.microsoft.com/en-us/learn
+
+### I have forked an amazing detailed guide from a kind person here for AZ 300/303 here - https://github.com/anandbright/az-300-prep-kit
+### For AZ 301/304 - https://github.com/anandbright/az-301-prep-kit
 
 From the certification dashboard choose online free way to prepare and follow the path they suggest in the certification dashboard.
 
