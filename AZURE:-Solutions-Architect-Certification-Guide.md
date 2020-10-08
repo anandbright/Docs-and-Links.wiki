@@ -9,7 +9,7 @@ Azure Solutions Architect Expert is one of the most sought after certifications 
 Take a look at full MS Azure Certification board here:
 ### https://docs.microsoft.com/en-us/learn/certifications/
 
-Azure Solutions Architect Expert requires you to you pass three exams:
+Azure Solutions Architect Expert was achieved by me after passing three exams:
 1. Azure Fundamentals
 2. AZ- 303
 3. AZ- 304
