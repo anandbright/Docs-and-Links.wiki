@@ -48,9 +48,10 @@ Microsoft's own learning portal is best. It gives you Azure sandbox environment 
 
 ### https://docs.microsoft.com/en-us/learn
 
-### I have forked an amazing detailed guide from a kind person here for AZ 300/303 here - https://github.com/anandbright/az-300-prep-kit
+### I have forked an amazing detailed guide from a kind person here 
+### For AZ 300/303 here - https://github.com/anandbright/az-300-prep-kit
 ### For AZ 301/304 - https://github.com/anandbright/az-301-prep-kit
-
+ 
 From the certification dashboard choose online free way to prepare and follow the path they suggest in the certification dashboard.
 
 ### Apart from that you will need to refer a lot of docs from MS Azure Documentation too:
@@ -92,12 +93,31 @@ https://quizlet.com/ for fun Azure conecpts flashcards
 
 ### Sample tests and questions:
 UDEMY:
+AZ-300 Microsoft Azure Architect Practice Exam Questions (2 tests)
+AZ-301/304 Azure Architect Design Practice Test (2 tests)
 
 Testprep https://www.testpreptraining.com/
 
+
+## Going a step further I have also scanned and uploaded my hand written notes which you can refer after practice tests.
+### How to use the notes:
+ 1. They are not exhaustive nor complete as it contains primarily those things which I was revising or reading.
+    For e.g. there is nothing for monitoring as I did monitoring for my own Azure project
+ 2. Take the point and go to Microsoft docs or try on Azure portal
+ 3. They are just few guiding points.
+
+## AZ 303 - https://github.com/anandbright/Docs-and-Links/blob/master/AZURE/Hand%20Notes%20AZ-303.pdf
+## AZ 304 - https://github.com/anandbright/Docs-and-Links/blob/master/AZURE/Hand%20Notes%20AZ-304.pdf
+## Additional points - https://github.com/anandbright/Docs-and-Links/blob/master/AZURE/Hand%20Notes%20Focus%20Points.pdf
+
 ## Exam:
 Scheduling- Schedule the exams in MS Certification page and choose a day for yourself where you could give a full day.
-During the exam-
+
+Before the Exam - Do a system check on the same laptop where you would write the exam.
+
+During the exam- Stay calm and take your time to read those big questions blocks. There is plenty of time to answer each question.
+
+## GOODLUCK!!!
 
 ## After the certification read these worthy articles and be updated as an architect:
 
